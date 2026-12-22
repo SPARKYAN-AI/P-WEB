@@ -3,913 +3,1374 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SPARKYAN — Digital Experiences</title>
 
-<!-- GOOGLE SEO -->
-<title>SPAKYAN | AI Technology & Innovation</title>
-
-<meta name="description" content="Welcome to SPAKYAN. Explore SPARK P.WEB, SPARK HQ, SPARK GO and our AI technology and innovation projects.">
-
-<meta name="keywords" content="SPAKYAN, SPARKYAN AI, SPARK P.WEB, SPARK HQ, SPARK GO, AI Technology">
-
-<meta name="author" content="SPAKYAN">
-
-<meta name="robots" content="index, follow">
-
-<link rel="canonical" href="https://spakyan.in/">
-
-<!-- FAVICON: Add sy-logo.png in the same folder -->
-<link rel="icon" type="image/png" href="/sparkyan-logo.png">
-<link rel="apple-touch-icon" href="/sy-logo.png">
-
-<!-- OPEN GRAPH / SOCIAL SHARING -->
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="SPAKYAN">
-<meta property="og:title" content="SPAKYAN | AI Technology & Innovation">
-<meta property="og:description" content="Explore SPARK P.WEB, SPARK HQ and SPARK GO by SPAKYAN.">
-<meta property="og:url" content="https://spakyan.in/">
-<meta property="og:image" content="https://spakyan.in/sy-logo.png">
-
-<!-- TWITTER / X -->
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="SPAKYAN | AI Technology & Innovation">
-<meta name="twitter:description" content="Explore SPARK P.WEB, SPARK HQ and SPARK GO.">
-<meta name="twitter:image" content="https://spakyan.in/sy-logo.png">
-
-<!-- GOOGLE STRUCTURED DATA -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "SPAKYAN",
-  "alternateName": "SPAKYAN AI",
-  "url": "https://spakyan.in/",
-  "description": "SPAKYAN explores AI technology and innovation through SPARK projects."
-}
-</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-*{
-  box-sizing:border-box;
-  margin:0;
-  padding:0;
+:root{
+--bg:#151714;
+--surface:#20231e;
+--surface2:#292d26;
+--lime:#d7ff54;
+--orange:#ff855e;
+--white:#f5f4ed;
+--muted:#a3a69c;
+--line:#393d35;
 }
 
-html,body{
-  width:100%;
-  min-height:100%;
-  font-family:Arial,Helvetica,sans-serif;
-  background:#01050b;
-  color:#e8fcff;
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
 }
 
 body{
-  overflow-x:hidden;
+background:var(--bg);
+color:var(--white);
+font-family:'DM Sans',sans-serif;
 }
 
-/* ================= BACKGROUND ================= */
-
-body::before{
-  content:"";
-  position:fixed;
-  inset:0;
-  z-index:-10;
-  background:
-    radial-gradient(circle at 50% 40%,rgba(0,220,255,.18),transparent 28%),
-    radial-gradient(circle at 75% 20%,rgba(30,80,255,.15),transparent 25%),
-    linear-gradient(180deg,#020914 0%,#031525 45%,#01050a 100%);
+button,input,textarea,select{
+font:inherit;
 }
 
-body::after{
-  content:"";
-  position:fixed;
-  inset:0;
-  z-index:-9;
-  background:
-    linear-gradient(rgba(0,234,255,.035) 1px,transparent 1px),
-    linear-gradient(90deg,rgba(0,234,255,.035) 1px,transparent 1px);
-  background-size:42px 42px;
-  animation:gridMove 14s linear infinite;
+button{
+cursor:pointer;
 }
 
-@keyframes gridMove{
-  to{background-position:42px 42px;}
+a{
+text-decoration:none;
+color:inherit;
 }
 
-/* ================= UFO ================= */
-
-.ufo{
-  position:fixed;
-  z-index:-5;
-  width:420px;
-  height:110px;
-  left:50%;
-  top:115px;
-  transform:translateX(-50%);
-  animation:ufoFloat 5s ease-in-out infinite;
+.container{
+width:min(1220px,91%);
+margin:auto;
 }
 
-.ufo-top{
-  position:absolute;
-  width:260px;
-  height:70px;
-  left:80px;
-  top:0;
-  border-radius:50%;
-  background:radial-gradient(ellipse,#8ff8ff 0%,#00bde8 18%,#073f75 45%,#010b18 75%);
-  box-shadow:0 0 25px #00eaff,0 0 70px rgba(0,234,255,.5);
+header{
+height:78px;
+border-bottom:1px solid var(--line);
+background:#151714ed;
+position:sticky;
+top:0;
+z-index:20;
+backdrop-filter:blur(15px);
 }
 
-.ufo-bottom{
-  position:absolute;
-  width:390px;
-  height:75px;
-  left:15px;
-  top:35px;
-  border-radius:50%;
-  background:radial-gradient(ellipse,#062d50 0%,#020b15 55%,#000 100%);
-  border:2px solid #00bde8;
-  box-shadow:0 0 30px rgba(0,234,255,.5);
-}
-
-.ufo-light{
-  position:absolute;
-  width:140px;
-  height:70px;
-  left:140px;
-  top:70px;
-  background:linear-gradient(to bottom,rgba(0,234,255,.7),rgba(0,234,255,0));
-  clip-path:polygon(30% 0,70% 0,100% 100%,0 100%);
-  filter:blur(5px);
-}
-
-@keyframes ufoFloat{
-  0%,100%{transform:translate(-50%,0);}
-  50%{transform:translate(-50%,18px);}
-}
-
-/* ================= CAR ================= */
-
-.car-art{
-  position:fixed;
-  z-index:-4;
-  left:50%;
-  bottom:245px;
-  transform:translateX(-50%);
-  width:650px;
-  height:190px;
-  animation:carGlow 3s ease-in-out infinite alternate;
-}
-
-.car-body{
-  position:absolute;
-  left:70px;
-  bottom:35px;
-  width:510px;
-  height:100px;
-  border-radius:45% 48% 18% 18%;
-  background:linear-gradient(145deg,#071d31,#02070c 55%,#061b2c);
-  border:2px solid #087da8;
-  box-shadow:0 0 25px rgba(0,200,255,.35),inset 0 0 35px rgba(0,160,255,.18);
-}
-
-.car-roof{
-  position:absolute;
-  left:190px;
-  top:5px;
-  width:270px;
-  height:80px;
-  border-radius:80% 80% 10% 10%;
-  background:linear-gradient(135deg,#082b43,#01060b);
-  border:2px solid #087da8;
-}
-
-.car-window{
-  position:absolute;
-  left:220px;
-  top:18px;
-  width:100px;
-  height:48px;
-  background:#031c31;
-  border:1px solid #00bde8;
-  transform:skew(-18deg);
-}
-
-.car-window2{
-  position:absolute;
-  left:330px;
-  top:18px;
-  width:105px;
-  height:48px;
-  background:#031c31;
-  border:1px solid #00bde8;
-  transform:skew(18deg);
-}
-
-.wheel{
-  position:absolute;
-  width:75px;
-  height:75px;
-  bottom:5px;
-  border-radius:50%;
-  background:#020306;
-  border:5px solid #071c29;
-  box-shadow:0 0 0 2px #008db5;
-}
-
-.wheel.left{left:115px;}
-.wheel.right{right:115px;}
-
-.headlight{
-  position:absolute;
-  width:75px;
-  height:13px;
-  background:#00eaff;
-  box-shadow:0 0 20px #00eaff;
-  border-radius:50%;
-  top:52px;
-}
-
-.headlight.left{left:82px;}
-.headlight.right{right:82px;}
-
-@keyframes carGlow{
-  from{filter:brightness(.8);}
-  to{filter:brightness(1.15);}
-}
-
-/* ================= APP ================= */
-
-.app{
-  max-width:1450px;
-  margin:auto;
-  padding:16px;
-}
-
-/* HEADER */
-
-.header{
-  min-height:76px;
-  border:1px solid #079fc0;
-  border-radius:18px;
-  background:rgba(1,12,21,.75);
-  backdrop-filter:blur(12px);
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:15px 24px;
-  box-shadow:0 0 30px rgba(0,220,255,.12);
-}
-
-.brand{
-  display:flex;
-  align-items:center;
-  gap:15px;
-}
-
-.brand-mark{
-  width:46px;
-  height:46px;
-  border:2px solid #00eaff;
-  border-radius:50%;
-  display:grid;
-  place-items:center;
-  font-size:23px;
-  box-shadow:0 0 20px rgba(0,234,255,.6);
+.navbar{
+height:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:20px;
 }
 
 .logo{
-  font-size:30px;
-  font-weight:bold;
-  letter-spacing:8px;
+font-family:'Space Grotesk';
+font-size:23px;
+font-weight:700;
+letter-spacing:-1px;
 }
 
-.logo span{color:#00eaff;}
-
-.tag{
-  margin-top:4px;
-  font-size:10px;
-  letter-spacing:4px;
-  color:#70cbd7;
+.logo span{
+color:var(--lime);
 }
 
-.ready{
-  color:#00eaff;
-  font-size:12px;
-  letter-spacing:2px;
+.logo small{
+display:block;
+font:9px 'DM Sans';
+letter-spacing:3px;
+color:var(--muted);
 }
 
-.dot{
-  display:inline-block;
-  width:9px;
-  height:9px;
-  margin-left:7px;
-  border-radius:50%;
-  background:#00ff9d;
-  box-shadow:0 0 14px #00ff9d;
+nav{
+display:flex;
+align-items:center;
+gap:24px;
 }
 
-/* HERO */
+nav button{
+background:none;
+border:0;
+color:#c5c8bd;
+font-size:12px;
+font-weight:700;
+}
+
+nav button:hover,
+nav button.active{
+color:var(--lime);
+}
+
+nav .nav-cta{
+background:var(--lime);
+color:#161813;
+padding:13px 20px;
+border-radius:4px;
+}
+
+nav .nav-cta:hover{
+background:white;
+color:#111;
+}
+
+.page{
+display:none;
+animation:appear .35s ease;
+}
+
+.page.active{
+display:block;
+}
+
+@keyframes appear{
+from{
+opacity:0;
+transform:translateY(9px);
+}
+to{
+opacity:1;
+transform:none;
+}
+}
 
 .hero{
-  margin:18px 0;
-  min-height:250px;
-  border:1px solid #078ba9;
-  border-radius:20px;
-  padding:38px;
-  background:linear-gradient(90deg,rgba(0,5,12,.88),rgba(0,8,15,.35));
-  backdrop-filter:blur(5px);
-  position:relative;
-  overflow:hidden;
+padding:72px 0 50px;
+display:grid;
+grid-template-columns:1.15fr .85fr;
+gap:45px;
+align-items:center;
 }
 
-.hero small{color:#00eaff;letter-spacing:5px;}
+.eyebrow{
+font-size:10px;
+letter-spacing:2.5px;
+color:var(--lime);
+font-weight:800;
+margin-bottom:22px;
+}
 
 .hero h1{
-  font-size:clamp(42px,6vw,75px);
-  margin:10px 0;
-  letter-spacing:2px;
-  text-shadow:0 0 30px rgba(0,234,255,.5);
+font-family:'Space Grotesk';
+font-size:clamp(52px,7vw,91px);
+line-height:.98;
+letter-spacing:-6px;
+font-weight:600;
 }
 
-.hero h1 span{color:#00eaff;}
-
-.hero p{color:#82c9d2;letter-spacing:5px;}
-
-.scan{
-  position:absolute;
-  width:300px;
-  height:2px;
-  right:20%;
-  bottom:35px;
-  background:#00eaff;
-  box-shadow:0 0 20px #00eaff;
-  animation:scan 3s infinite;
+.hero h1 span{
+color:var(--lime);
 }
 
-@keyframes scan{
-  0%,100%{transform:translateY(-50px);opacity:.1;}
-  50%{transform:translateY(50px);opacity:1;}
+.hero-copy{
+color:#b7b9b0;
+line-height:1.8;
+font-size:14px;
+max-width:550px;
+margin-top:25px;
 }
 
-/* MAIN */
-
-.layout{
-  display:grid;
-  grid-template-columns:1fr 300px;
-  gap:18px;
+.actions{
+display:flex;
+gap:12px;
+margin-top:29px;
+flex-wrap:wrap;
 }
 
-.options{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:18px;
+.btn{
+border:0;
+background:var(--lime);
+color:#171914;
+padding:15px 22px;
+font-size:12px;
+font-weight:800;
+border-radius:4px;
 }
 
-.option{
-  min-height:240px;
-  text-align:left;
-  padding:26px;
-  border-radius:18px;
-  border:1px solid #078ba9;
-  color:#dffcff;
-  background:linear-gradient(145deg,rgba(2,20,31,.9),rgba(1,8,14,.82));
-  backdrop-filter:blur(10px);
-  cursor:pointer;
-  transition:.2s;
-  box-shadow:0 0 20px rgba(0,190,255,.08);
+.btn:hover{
+background:#fff;
 }
 
-.option:hover{
-  transform:translateY(-5px);
-  border-color:#00eaff;
-  box-shadow:0 0 35px rgba(0,234,255,.25);
+.btn-outline{
+background:transparent;
+border:1px solid #65685f;
+color:white;
 }
 
-.icon{
-  width:75px;
-  height:75px;
-  border-radius:50%;
-  display:grid;
-  place-items:center;
-  font-size:35px;
-  border:2px solid #00eaff;
-  color:#00eaff;
-  box-shadow:0 0 25px rgba(0,234,255,.3);
-  margin-bottom:20px;
+.btn-outline:hover{
+background:var(--surface2);
 }
 
-.option:nth-child(2) .icon{color:#8d70ff;border-color:#8d70ff;}
-.option:nth-child(3) .icon{color:#ff55d6;border-color:#ff55d6;}
-.option:nth-child(4) .icon{color:#00ffc8;border-color:#00ffc8;}
-
-.option h2{font-size:19px;letter-spacing:2px;}
-
-.option p{
-  margin-top:10px;
-  color:#78aeb8;
-  font-size:13px;
-  line-height:1.5;
+.hero-visual{
+height:440px;
+position:relative;
+border-radius:5px;
+overflow:hidden;
+background:url("https://images.unsplash.com/photo-1558655146-d09347e92766?w=1200") center/cover;
 }
 
-.select{
-  display:inline-block;
-  margin-top:17px;
-  border:1px solid #00bcd4;
-  border-radius:8px;
-  padding:9px 17px;
-  color:#00eaff;
-  font-size:12px;
-  letter-spacing:2px;
+.hero-visual:after{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(0deg,#111b 0%,transparent 65%);
 }
 
-/* LOG */
-
-.sidebar{
-  border:1px solid #078ba9;
-  border-radius:18px;
-  background:rgba(1,11,19,.82);
-  backdrop-filter:blur(12px);
-  padding:18px;
-  min-height:500px;
+.visual-tag{
+position:absolute;
+z-index:2;
+bottom:22px;
+left:22px;
+background:var(--lime);
+color:#151714;
+padding:12px 16px;
+font-size:11px;
+font-weight:800;
 }
 
-.side-title{
-  padding-bottom:14px;
-  border-bottom:1px solid #164553;
-  display:flex;
-  justify-content:space-between;
+.hero-bottom{
+border-top:1px solid var(--line);
+border-bottom:1px solid var(--line);
+padding:20px 0;
+display:flex;
+justify-content:space-between;
+gap:15px;
+flex-wrap:wrap;
+color:var(--muted);
+font-size:11px;
+letter-spacing:1px;
 }
 
-.side-title h3{
-  color:#7eeeff;
-  letter-spacing:2px;
-  font-size:15px;
+.hero-bottom strong{
+color:var(--white);
 }
 
-.log{
-  height:410px;
-  overflow:auto;
-  margin-top:12px;
-  color:#8dd9e5;
-  font:12px/2 monospace;
+.section{
+padding:75px 0;
 }
 
-/* FOOTER */
-
-.footer{
-  margin-top:18px;
-  border:1px solid #078ba9;
-  border-radius:16px;
-  padding:14px;
-  display:flex;
-  justify-content:space-around;
-  flex-wrap:wrap;
-  background:rgba(1,11,19,.75);
-  color:#6da6af;
-  font-size:11px;
+.section-top{
+display:flex;
+justify-content:space-between;
+align-items:end;
+gap:25px;
+margin-bottom:35px;
 }
 
-.footer span{color:#00eaff;}
-
-/* PANELS */
-
-.panel{display:none;margin-top:18px;}
-.panel.active{display:block;}
-
-.panel-head{
-  display:flex;
-  align-items:center;
-  gap:15px;
-  margin-bottom:18px;
+.section-top h2{
+font-family:'Space Grotesk';
+font-size:clamp(35px,5vw,58px);
+letter-spacing:-3px;
+line-height:1.05;
+max-width:680px;
 }
 
-.back,.btn{
-  border:1px solid #078ba9;
-  background:#03131d;
-  color:#00eaff;
-  border-radius:8px;
-  padding:11px 18px;
-  cursor:pointer;
+.section-top p{
+max-width:360px;
+color:var(--muted);
+font-size:13px;
+line-height:1.8;
 }
-
-.back:hover,.btn:hover{
-  border-color:#00eaff;
-  box-shadow:0 0 15px rgba(0,234,255,.3);
-}
-
-.panel-title{letter-spacing:3px;}
 
 .card{
-  border:1px solid #078ba9;
-  border-radius:16px;
-  padding:20px;
-  background:rgba(1,12,20,.86);
-  margin-bottom:16px;
+background:var(--surface);
+border:1px solid var(--line);
+padding:26px;
+position:relative;
 }
 
 .card h3{
-  color:#7eeeff;
-  letter-spacing:2px;
-  font-size:13px;
-  margin-bottom:14px;
+font-family:'Space Grotesk';
+font-size:22px;
+margin-bottom:10px;
 }
 
-.row{display:flex;gap:10px;}
-
-.input{
-  flex:1;
-  padding:12px;
-  border:1px solid #176477;
-  border-radius:8px;
-  background:#020a10;
-  color:white;
+.card p{
+font-size:13px;
+line-height:1.8;
+color:var(--muted);
 }
 
-/* CAR CONTROLS */
-
-.car{
-  width:320px;
-  max-width:100%;
-  margin:auto;
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:9px;
+.service-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:12px;
 }
 
-.car button,.servo button{height:64px;font-size:24px;}
-
-/* CAMERA */
-
-.camera{
-  height:400px;
-  border:1px solid #145b6d;
-  border-radius:12px;
-  background:#000;
-  display:grid;
-  place-items:center;
-  overflow:hidden;
+.service-card{
+min-height:225px;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
 }
 
-.camera img{width:100%;height:100%;object-fit:contain;}
-.camtext{color:#356c77;}
-
-/* MOBILE */
-
-@media(max-width:900px){
-  .layout{grid-template-columns:1fr;}
-  .sidebar{min-height:220px;}
-  .log{height:150px;}
-  .car-art{transform:translateX(-50%) scale(.65);bottom:230px;}
-  .ufo{transform:translateX(-50%) scale(.65);}
+.service-card:nth-child(2){
+background:#252a20;
 }
 
-@media(max-width:650px){
-  .options{grid-template-columns:1fr;}
-  .hero{padding:28px 22px;}
-  .logo{font-size:22px;letter-spacing:5px;}
-  .ready{display:none;}
-  .car-art{display:none;}
-  .ufo{top:130px;transform:translateX(-50%) scale(.45);}
-  .row{flex-direction:column;}
+.service-card:nth-child(4){
+background:#28231f;
+}
+
+.service-no{
+color:var(--lime);
+font-size:11px;
+letter-spacing:2px;
+}
+
+.service-symbol{
+font-size:28px;
+color:var(--lime);
+margin:22px 0;
+}
+
+.service-card p{
+max-width:300px;
+}
+
+.about-layout{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+
+.about-picture{
+min-height:390px;
+background:url("https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1100") center/cover;
+}
+
+.about-text{
+background:var(--lime);
+color:#161813;
+padding:45px;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+}
+
+.about-text .eyebrow{
+color:#4d5a22;
+}
+
+.about-text h3{
+font:600 clamp(29px,4vw,48px)/1.12 'Space Grotesk';
+letter-spacing:-2px;
+}
+
+.about-text p{
+font-size:13px;
+line-height:1.8;
+max-width:440px;
+margin-top:22px;
+}
+
+.packages{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:12px;
+}
+
+.package{
+min-height:365px;
+display:flex;
+flex-direction:column;
+}
+
+.package:nth-child(2){
+background:var(--lime);
+color:#171914;
+}
+
+.package:nth-child(2) p,
+.package:nth-child(2) li{
+color:#404635;
+}
+
+.package:nth-child(2) .package-label,
+.package:nth-child(2) .package-link{
+color:#26330d;
+}
+
+.package-label{
+color:var(--lime);
+font-size:10px;
+letter-spacing:2px;
+font-weight:800;
+}
+
+.package h3{
+font-size:34px;
+margin:28px 0 10px;
+}
+
+.package ul{
+list-style:none;
+margin:20px 0;
+}
+
+.package li{
+border-bottom:1px solid var(--line);
+padding:10px 0;
+color:#c2c5bb;
+font-size:12px;
+}
+
+.package li:before{
+content:"↗";
+margin-right:10px;
+color:var(--lime);
+}
+
+.package:nth-child(2) li{
+border-color:#a9c84c;
+}
+
+.package-link{
+margin-top:auto;
+color:var(--lime);
+font-size:12px;
+font-weight:800;
+cursor:pointer;
+}
+
+.project-grid{
+display:grid;
+grid-template-columns:1.2fr .8fr;
+gap:14px;
+}
+
+.project{
+background:var(--surface);
+padding:12px;
+}
+
+.project img{
+width:100%;
+height:260px;
+object-fit:cover;
+display:block;
+filter:saturate(.8);
+}
+
+.project:first-child img{
+height:390px;
+}
+
+.project-meta{
+display:flex;
+justify-content:space-between;
+gap:10px;
+padding:16px 5px 5px;
+font-size:13px;
+}
+
+.project-meta span{
+color:var(--muted);
+font-size:11px;
+}
+
+.project-stack{
+display:grid;
+gap:14px;
+}
+
+.project-stack .project img{
+height:170px;
+}
+
+.process-list{
+border-top:1px solid var(--line);
+}
+
+.process-row{
+display:grid;
+grid-template-columns:100px 1fr 1fr;
+gap:20px;
+padding:27px 10px;
+border-bottom:1px solid var(--line);
+align-items:center;
+}
+
+.process-row .num{
+color:var(--lime);
+font-size:12px;
+}
+
+.process-row h3{
+font:500 25px 'Space Grotesk';
+}
+
+.process-row p{
+color:var(--muted);
+font-size:12px;
+line-height:1.7;
+}
+
+.contact-layout{
+display:grid;
+grid-template-columns:.8fr 1.2fr;
+gap:20px;
+}
+
+.contact-left{
+background:var(--lime);
+color:#171914;
+padding:40px;
+}
+
+.contact-left .eyebrow{
+color:#4a5721;
+}
+
+.contact-left h2{
+font:600 45px/1.1 'Space Grotesk';
+letter-spacing:-2px;
+}
+
+.contact-left p{
+font-size:13px;
+line-height:1.8;
+margin-top:20px;
+}
+
+.contact-left .contact-line{
+border-top:1px solid #a5c341;
+padding:15px 0;
+margin-top:22px;
+font-size:12px;
+}
+
+.form-box{
+background:var(--surface);
+border:1px solid var(--line);
+padding:30px;
+}
+
+.form-box h3{
+font:600 25px 'Space Grotesk';
+margin-bottom:8px;
+}
+
+.form-box>p{
+color:var(--muted);
+font-size:12px;
+margin-bottom:22px;
+}
+
+form{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+}
+
+input,select,textarea{
+background:#171a16;
+border:1px solid #41463c;
+color:white;
+padding:15px;
+width:100%;
+border-radius:2px;
+outline:none;
+font-size:12px;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+border-color:var(--lime);
+}
+
+textarea{
+min-height:110px;
+resize:vertical;
+}
+
+.full{
+grid-column:1/-1;
+}
+
+footer{
+border-top:1px solid var(--line);
+padding:25px 0;
+color:var(--muted);
+font-size:10px;
+letter-spacing:1px;
+}
+
+.footer{
+display:flex;
+justify-content:space-between;
+gap:15px;
+flex-wrap:wrap;
+}
+
+@media(max-width:850px){
+
+.navbar{
+align-items:flex-start;
+flex-direction:column;
+height:auto;
+padding:14px 0;
+}
+
+header{
+height:auto;
+}
+
+nav{
+width:100%;
+overflow-x:auto;
+gap:18px;
+padding:8px 0;
+}
+
+nav button{
+white-space:nowrap;
+}
+
+.hero{
+grid-template-columns:1fr;
+padding-top:45px;
+}
+
+.hero-visual{
+height:300px;
+}
+
+.section-top{
+display:block;
+}
+
+.section-top p{
+margin-top:15px;
+}
+
+.service-grid{
+grid-template-columns:1fr 1fr;
+}
+
+.packages{
+grid-template-columns:1fr;
+}
+
+.about-layout{
+grid-template-columns:1fr;
+}
+
+.about-picture{
+min-height:260px;
+}
+
+.contact-layout{
+grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:560px){
+
+.container{
+width:92%;
+}
+
+.hero h1{
+font-size:55px;
+letter-spacing:-3px;
+}
+
+.hero-visual{
+height:230px;
+}
+
+.service-grid{
+grid-template-columns:1fr;
+}
+
+.project-grid{
+grid-template-columns:1fr;
+}
+
+.project:first-child img{
+height:240px;
+}
+
+.process-row{
+grid-template-columns:55px 1fr;
+}
+
+.process-row p{
+grid-column:2;
+}
+
+form{
+grid-template-columns:1fr;
+}
+
+.full{
+grid-column:auto;
+}
+
+.about-text{
+padding:28px;
+}
+
+.contact-left{
+padding:28px;
+}
+
+.contact-left h2{
+font-size:36px;
+}
+
 }
 </style>
 </head>
 
 <body>
 
-<div class="ufo">
-  <div class="ufo-top"></div>
-  <div class="ufo-bottom"></div>
-  <div class="ufo-light"></div>
+<header>
+<div class="container navbar">
+
+<div class="logo">
+SPARK<span>YAN.</span>
+<small>DIGITAL STUDIO</small>
 </div>
 
-<div class="car-art">
-  <div class="car-body">
-    <div class="headlight left"></div>
-    <div class="headlight right"></div>
-  </div>
-  <div class="car-roof"></div>
-  <div class="car-window"></div>
-  <div class="car-window2"></div>
-  <div class="wheel left"></div>
-  <div class="wheel right"></div>
+<nav>
+<button class="active" data-page="home">Home</button>
+<button data-page="about">About</button>
+<button data-page="services">Services</button>
+<button data-page="packages">Packages</button>
+<button data-page="work">Projects</button>
+<button data-page="process">Process</button>
+<button class="nav-cta" data-page="contact">Let's Talk ↗</button>
+</nav>
+
 </div>
-
-<div class="app">
-
-<header class="header">
-  <div class="brand">
-    <div class="brand-mark">A</div>
-    <div>
-      <div class="logo">SPARK <span>P.WEB</span></div>
-      <div class="tag">SMART CONTROL • SMARTER TOMORROW</div>
-    </div>
-  </div>
-  <div class="ready">◉ SYSTEM READY <i class="dot"></i></div>
 </header>
 
-<section id="home">
-  <div class="hero">
-    <small>WELCOME TO</small>
-    <h1>SPARK<span>YAN </span></h1>
-    <p>CONTROL • MONITOR • EXPLORE</p>
-    <div class="scan"></div>
-  </div>
+<main class="container">
 
-  <div class="layout">
-    <div class="options">
+<!-- HOME PAGE -->
 
-      <button class="option" onclick="openPanel('carPanel')">
-        <div class="icon">🚗</div>
-        <h2>CAR CONTROL</h2>
-        <p>Control SPARK car movement using ESP8266.</p>
-        <span class="select">SELECT ›</span>
-      </button>
+<section class="page active" id="home">
 
-      <button class="option" onclick="openPanel('cameraPanel')">
-        <div class="icon">📷</div>
-        <h2>CAR + CAMERA CONTROL</h2>
-        <p>Car movement plus A9 camera and camera control.</p>
-        <span class="select">SELECT ›</span>
-      </button>
+<div class="hero">
 
-      <button class="option" onclick="openPanel('micPanel')">
-        <div class="icon">🎤</div>
-        <h2>CAR + CAMERA + MIC CONTROL</h2>
-        <p>Car, camera and microphone control in one panel.</p>
-        <span class="select">SELECT ›</span>
-      </button>
+<div>
 
-      <button class="option" onclick="openPanel('systemPanel')">
-        <div class="icon">⚙</div>
-        <h2>WHOLE SYSTEM CONTROL</h2>
-        <p>Full SPARK control, connection, car, servo, camera and microphone.</p>
-        <span class="select">SELECT ›</span>
-      </button>
+<div class="eyebrow">
+INDEPENDENT DIGITAL STUDIO · WEB DESIGN
+</div>
 
-    </div>
+<h1>
+We make<br>
+digital feel<br>
+<span>different.</span>
+</h1>
 
-    <aside class="sidebar">
-      <div class="side-title">
-        <h3>◈ SYSTEM LOG</h3>
-        <span>⌃</span>
-      </div>
-      <div id="log" class="log"></div>
-    </aside>
-  </div>
+<p class="hero-copy">
+We design and develop distinctive digital experiences for businesses ready to make a stronger impression. Thoughtful visuals. Clear thinking. Purposeful technology.
+</p>
+
+<div class="actions">
+<button class="btn" data-page="contact">Start a Project ↗</button>
+<button class="btn btn-outline" data-page="work">Explore Our Work</button>
+</div>
+
+</div>
+
+<div class="hero-visual">
+<div class="visual-tag">
+DESIGN WITH PURPOSE — SPARKYAN
+</div>
+</div>
+
+</div>
+
+<div class="hero-bottom">
+<span><strong>DESIGN</strong> / DEVELOPMENT</span>
+<span>CREATIVE THINKING / REAL SOLUTIONS</span>
+<span>BUILT AROUND YOUR BUSINESS</span>
+</div>
+
+<div class="section">
+
+<div class="section-top">
+<h2>Not just another<br>website company.</h2>
+<p>We bring together design, strategy and development to create a digital presence that feels like your brand.</p>
+</div>
+
+<div class="service-grid">
+
+<div class="card service-card">
+<span class="service-no">01 / THINK</span>
+<div>
+<div class="service-symbol">✳</div>
+<h3>Strategy first.</h3>
+<p>Start with the right questions before writing a single line of code.</p>
+</div>
+</div>
+
+<div class="card service-card">
+<span class="service-no">02 / DESIGN</span>
+<div>
+<div class="service-symbol">◈</div>
+<h3>Visual identity.</h3>
+<p>Distinctive layouts and thoughtful visual systems.</p>
+</div>
+</div>
+
+<div class="card service-card">
+<span class="service-no">03 / BUILD</span>
+<div>
+<div class="service-symbol">⌘</div>
+<h3>Made to work.</h3>
+<p>Responsive development with purposeful functionality.</p>
+</div>
+</div>
+
+</div>
+</div>
 </section>
 
-<section id="carPanel" class="panel">
-  <div class="panel-head">
-    <button class="back" onclick="goHome()">← BACK</button>
-    <h2 class="panel-title">CAR CONTROL</h2>
-  </div>
 
-  <div class="card">
-    <h3>ESP8266 CONNECTION</h3>
-    <div class="row">
-      <input class="input" id="robot1" value="http://192.168.4.1">
-      <button class="btn" onclick="connect('robot1')">CONNECT</button>
-    </div>
-  </div>
+<!-- ABOUT PAGE -->
 
-  <div class="card">
-    <h3>MOVEMENT</h3>
-    <div class="car">
-      <span></span>
-      <button onpointerdown="car('F')" onpointerup="car('S')">▲</button>
-      <span></span>
-      <button onpointerdown="car('L')" onpointerup="car('S')">◀</button>
-      <button onclick="car('S')">■</button>
-      <button onpointerdown="car('R')" onpointerup="car('S')">▶</button>
-      <span></span>
-      <button onpointerdown="car('B')" onpointerup="car('S')">▼</button>
-      <span></span>
-    </div>
-  </div>
+<section class="page section" id="about">
+
+<div class="eyebrow">01 — WHO WE ARE</div>
+
+<div class="section-top">
+<h2>Good work starts<br>with good thinking.</h2>
+<p>SPARKYAN is a digital web studio focused on making online experiences more useful, memorable and meaningful.</p>
+</div>
+
+<div class="about-layout">
+
+<div class="about-picture"></div>
+
+<div class="about-text">
+
+<div class="eyebrow">OUR POINT OF VIEW</div>
+
+<div>
+<h3>We believe your website should say something about you.</h3>
+
+<p>
+Every business has a story. Our job is to turn that story into a digital experience that is clear, engaging and easy to use. We combine visual creativity with practical development to help your brand show up with confidence.
+</p>
+</div>
+
+<div class="eyebrow">
+CLARITY / CREATIVITY / CRAFT
+</div>
+
+</div>
+</div>
 </section>
 
-<section id="cameraPanel" class="panel">
-  <div class="panel-head">
-    <button class="back" onclick="goHome()">← BACK</button>
-    <h2 class="panel-title">CAR + CAMERA CONTROL</h2>
-  </div>
 
-  <div class="card">
-    <h3>CAMERA</h3>
-    <div class="row">
-      <input class="input" id="cam1" placeholder="A9 camera stream URL">
-      <button class="btn" onclick="loadCamera('cam1','view1')">OPEN</button>
-    </div>
-    <br>
-    <div class="camera">
-      <img id="view1">
-      <span id="ct1" class="camtext">CAMERA STANDBY</span>
-    </div>
-  </div>
+<!-- SERVICES PAGE -->
 
-  <div class="card">
-    <h3>CAR</h3>
-    <div class="car">
-      <span></span>
-      <button onpointerdown="car('F')" onpointerup="car('S')">▲</button>
-      <span></span>
-      <button onpointerdown="car('L')" onpointerup="car('S')">◀</button>
-      <button onclick="car('S')">■</button>
-      <button onpointerdown="car('R')" onpointerup="car('S')">▶</button>
-      <span></span>
-      <button onpointerdown="car('B')" onpointerup="car('S')">▼</button>
-      <span></span>
-    </div>
-  </div>
+<section class="page section" id="services">
+
+<div class="eyebrow">02 — WHAT WE DO</div>
+
+<div class="section-top">
+<h2>Ideas into<br>digital reality.</h2>
+<p>Explore our core services, each designed to solve a different part of your digital challenge.</p>
+</div>
+
+<div class="service-grid">
+
+<div class="card service-card">
+<span class="service-no">01 / WEB</span>
+<div>
+<div class="service-symbol">↗</div>
+<h3>Website Design</h3>
+<p>Distinctive interfaces and custom page layouts.</p>
+</div>
+</div>
+
+<div class="card service-card">
+<span class="service-no">02 / CODE</span>
+<div>
+<div class="service-symbol">⌘</div>
+<h3>Development</h3>
+<p>Responsive and reliable website development.</p>
+</div>
+</div>
+
+<div class="card service-card">
+<span class="service-no">03 / BRAND</span>
+<div>
+<div class="service-symbol">✳</div>
+<h3>Business Websites</h3>
+<p>Professional online homes for growing businesses.</p>
+</div>
+</div>
+
+<div class="card service-card">
+<span class="service-no">04 / FOCUS</span>
+<div>
+<div class="service-symbol">◎</div>
+<h3>Landing Pages</h3>
+<p>Purposeful pages for campaigns and services.</p>
+</div>
+</div>
+
+<div class="card service-card">
+<span class="service-no">05 / EXPERIENCE</span>
+<div>
+<div class="service-symbol">◉</div>
+<h3>UI / UX Design</h3>
+<p>Better navigation and more intuitive experiences.</p>
+</div>
+</div>
+
+<div class="card service-card">
+<span class="service-no">06 / REFRESH</span>
+<div>
+<div class="service-symbol">↻</div>
+<h3>Website Redesign</h3>
+<p>Bring an existing website into a fresh direction.</p>
+</div>
+</div>
+
+</div>
 </section>
 
-<section id="micPanel" class="panel">
-  <div class="panel-head">
-    <button class="back" onclick="goHome()">← BACK</button>
-    <h2 class="panel-title">CAR + CAMERA + MIC</h2>
-  </div>
 
-  <div class="card">
-    <h3>CAMERA</h3>
-    <div class="row">
-      <input class="input" id="cam2" placeholder="A9 camera stream URL">
-      <button class="btn" onclick="loadCamera('cam2','view2')">OPEN</button>
-    </div>
-    <br>
-    <div class="camera">
-      <img id="view2">
-      <span id="ct2" class="camtext">CAMERA STANDBY</span>
-    </div>
-  </div>
+<!-- PACKAGES PAGE -->
 
-  <div class="card">
-    <h3>MICROPHONE</h3>
-    <button class="btn" onclick="startMic()">🎤 START MIC</button>
-    <button class="btn" onclick="stopMic()">STOP</button>
-  </div>
+<section class="page section" id="packages">
+
+<div class="eyebrow">03 — WAYS TO WORK TOGETHER</div>
+
+<div class="section-top">
+<h2>Find your<br>starting point.</h2>
+<p>Different businesses need different levels of support. Choose the direction that fits your requirements.</p>
+</div>
+
+<div class="packages">
+
+<div class="card package">
+
+<span class="package-label">01 / ESSENTIAL</span>
+<h3>Basic.</h3>
+
+<p>Everything you need to establish a clean and credible online presence.</p>
+
+<ul>
+<li>Essential website pages</li>
+<li>Responsive design</li>
+<li>Business information</li>
+<li>Contact section</li>
+<li>Launch assistance</li>
+</ul>
+
+<a class="package-link" data-page="contact">DISCUSS BASIC ↗</a>
+
+</div>
+
+
+<div class="card package">
+
+<span class="package-label">02 / GROWTH</span>
+<h3>Professional.</h3>
+
+<p>More flexibility and a richer experience for an expanding business.</p>
+
+<ul>
+<li>Custom visual direction</li>
+<li>Multiple dedicated pages</li>
+<li>Services and portfolio</li>
+<li>Enhanced interactions</li>
+<li>SEO-ready structure</li>
+</ul>
+
+<a class="package-link" data-page="contact">DISCUSS PROFESSIONAL ↗</a>
+
+</div>
+
+
+<div class="card package">
+
+<span class="package-label">03 / CUSTOM</span>
+<h3>Premium.</h3>
+
+<p>A tailored website experience for broader and more specific needs.</p>
+
+<ul>
+<li>Detailed custom interface</li>
+<li>Advanced page layouts</li>
+<li>Custom feature planning</li>
+<li>Expanded brand presentation</li>
+<li>Project coordination</li>
+</ul>
+
+<a class="package-link" data-page="contact">DISCUSS PREMIUM ↗</a>
+
+</div>
+
+</div>
 </section>
 
-<section id="systemPanel" class="panel">
-  <div class="panel-head">
-    <button class="back" onclick="goHome()">← BACK</button>
-    <h2 class="panel-title">WHOLE SYSTEM CONTROL</h2>
-  </div>
 
-  <div class="card">
-    <h3>ESP8266</h3>
-    <div class="row">
-      <input class="input" id="robot3" value="http://192.168.4.1">
-      <button class="btn" onclick="connect('robot3')">CONNECT</button>
-    </div>
-  </div>
+<!-- PROJECTS PAGE -->
 
-  <div class="card">
-    <h3>CAMERA</h3>
-    <div class="row">
-      <input class="input" id="cam3" placeholder="A9 camera stream URL">
-      <button class="btn" onclick="loadCamera('cam3','view3')">OPEN</button>
-    </div>
-    <br>
-    <div class="camera">
-      <img id="view3">
-      <span id="ct3" class="camtext">CAMERA STANDBY</span>
-    </div>
-  </div>
+<section class="page section" id="work">
 
-  <div class="card">
-    <h3>CAR CONTROL</h3>
-    <div class="car">
-      <span></span>
-      <button onpointerdown="car('F')" onpointerup="car('S')">▲</button>
-      <span></span>
-      <button onpointerdown="car('L')" onpointerup="car('S')">◀</button>
-      <button onclick="car('S')">■</button>
-      <button onpointerdown="car('R')" onpointerup="car('S')">▶</button>
-      <span></span>
-      <button onpointerdown="car('B')" onpointerup="car('S')">▼</button>
-      <span></span>
-    </div>
-  </div>
+<div class="eyebrow">04 — SELECTED DIRECTIONS</div>
+
+<div class="section-top">
+<h2>Different ideas.<br>Distinctive outcomes.</h2>
+<p>Visual concepts showing possible directions for different types of websites. These are concept examples, not client projects.</p>
+</div>
+
+<div class="project-grid">
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1100" alt="Business website dashboard concept">
+
+<div class="project-meta">
+<strong>Business / Digital Presence</strong>
+<span>01 — CONCEPT</span>
+</div>
+
+</div>
+
+<div class="project-stack">
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=900" alt="Creative web design concept">
+
+<div class="project-meta">
+<strong>Creative / Portfolio</strong>
+<span>02</span>
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=900" alt="Website layout concept">
+
+<div class="project-meta">
+<strong>Product / Landing</strong>
+<span>03</span>
+</div>
+
+</div>
+
+</div>
+</div>
 </section>
 
-<footer class="footer">
-  <div>WiFi <span>READY</span></div>
-  <div>ESP8266 <span>READY</span></div>
-  <div>SPARK P.WEB <span>v1.0.0</span></div>
-  <div>TIME <span id="clock">--:--</span></div>
+
+<!-- PROCESS PAGE -->
+
+<section class="page section" id="process">
+
+<div class="eyebrow">05 — HOW WE WORK</div>
+
+<div class="section-top">
+<h2>A clear path<br>from idea to live.</h2>
+<p>Good projects need structure. Our process keeps the work understandable at every stage.</p>
+</div>
+
+<div class="process-list">
+
+<div class="process-row">
+<span class="num">01 / DISCOVER</span>
+<h3>Understand the brief.</h3>
+<p>We learn about your business, audience, goals and expectations.</p>
+</div>
+
+<div class="process-row">
+<span class="num">02 / DEFINE</span>
+<h3>Plan the experience.</h3>
+<p>We define the website structure, design direction and required features.</p>
+</div>
+
+<div class="process-row">
+<span class="num">03 / CREATE</span>
+<h3>Design and develop.</h3>
+<p>We bring the agreed direction to life and review the details.</p>
+</div>
+
+<div class="process-row">
+<span class="num">04 / DELIVER</span>
+<h3>Prepare for launch.</h3>
+<p>After approval, we prepare the website for publishing.</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- CONTACT PAGE -->
+
+<section class="page section" id="contact">
+
+<div class="eyebrow">06 — START SOMETHING</div>
+
+<div class="section-top">
+<h2>Have something<br>in mind?</h2>
+<p>Tell us about your project. We'll understand your requirements and discuss the right way forward.</p>
+</div>
+
+<div class="contact-layout">
+
+<div class="contact-left">
+
+<div class="eyebrow">LET'S CREATE</div>
+
+<h2>Make your next move a good one.</h2>
+
+<p>
+From a new business website to a complete digital experience, let's talk about what you want to build.
+</p>
+
+<div class="contact-line">01 — Tell us your idea</div>
+<div class="contact-line">02 — Discuss the details</div>
+<div class="contact-line">03 — Plan your project</div>
+
+</div>
+
+
+<div class="form-box">
+
+<h3>Project enquiry.</h3>
+<p>Share the essentials and start the conversation.</p>
+
+<form
+  class="enquiry"
+  action="https://formsubmit.co/sparkyan8394@gmail.com"
+  method="POST"
+>
+
+<!-- EMAIL SETTINGS -->
+
+<input
+  type="hidden"
+  name="_subject"
+  value="New SPARKYAN Project Enquiry"
+>
+
+<input
+  type="hidden"
+  name="_template"
+  value="table"
+>
+
+<input
+  type="hidden"
+  name="_captcha"
+  value="true"
+>
+
+<!-- SPAM PROTECTION -->
+
+<input
+  type="text"
+  name="_honey"
+  style="display:none"
+  tabindex="-1"
+  autocomplete="off"
+>
+
+
+<!-- CUSTOMER NAME -->
+
+<input
+  type="text"
+  name="Customer Name"
+  placeholder="Your name"
+  autocomplete="name"
+  required
+>
+
+
+<!-- CUSTOMER EMAIL -->
+
+<input
+  type="email"
+  name="Customer Email"
+  placeholder="Email address"
+  autocomplete="email"
+  required
+>
+
+
+<!-- PHONE NUMBER -->
+
+<input
+  type="tel"
+  name="Phone Number"
+  placeholder="Phone number"
+  autocomplete="tel"
+>
+
+
+<!-- SERVICE SELECTION -->
+
+<select name="Selected Service" required>
+
+<option value="">Choose a service</option>
+
+<option value="Website Design">Website Design</option>
+
+<option value="Web Development">Web Development</option>
+
+<option value="Business Website">Business Website</option>
+
+<option value="Landing Page">Landing Page</option>
+
+<option value="Website Redesign">Website Redesign</option>
+
+<option value="Basic Package">Basic Package</option>
+
+<option value="Professional Package">Professional Package</option>
+
+<option value="Premium Package">Premium Package</option>
+
+<option value="Other Requirements">Other Requirements</option>
+
+</select>
+
+
+<!-- PROJECT DETAILS -->
+
+<textarea
+  class="full"
+  name="Project Details"
+  placeholder="Tell us about your project..."
+  required
+></textarea>
+
+
+<!-- SUBMIT BUTTON -->
+
+<button class="btn full" type="submit">
+Send project enquiry ↗
+</button>
+
+
+<p
+  class="full form-note"
+  style="font-size:10px;color:var(--muted)"
+>
+Your enquiry will be sent to the SPARKYAN team.
+</p>
+
+</form>
+
+</div>
+</div>
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container footer">
+
+<span>© 2026 SPARKYAN</span>
+
+<span>INDEPENDENT DIGITAL STUDIO</span>
+
+<span>MADE BY AARAV KHARI</span>
+
+</div>
+
 </footer>
 
-</div>
+
+<!-- WEBSITE JAVASCRIPT -->
 
 <script>
-let ROBOT_URL = "http://192.168.4.1";
-let micStream = null;
 
-function addLog(text){
-  const log = document.getElementById("log");
-  log.innerHTML += "[" + new Date().toLocaleTimeString() + "] " + text + "<br>";
-  log.scrollTop = log.scrollHeight;
-}
+// =====================================
+// SPARKYAN PAGE NAVIGATION
+// =====================================
 
-function openPanel(id){
-  document.getElementById("home").style.display = "none";
-  document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
-  document.getElementById(id).classList.add("active");
-  addLog("Panel opened");
-}
+function openPage(id){
 
-function goHome(){
-  car("S");
-  document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
-  document.getElementById("home").style.display = "block";
-  addLog("Returned to home");
-}
+  // Hide all pages
+  document.querySelectorAll('.page').forEach(page=>{
+    page.classList.remove('active');
+  });
 
-async function connect(id){
-  ROBOT_URL = document.getElementById(id).value.trim().replace(/\/+$/,"");
-  addLog("Connecting to " + ROBOT_URL);
-  try{
-    const response = await fetch(ROBOT_URL + "/ping",{cache:"no-store"});
-    if(!response.ok) throw new Error();
-    addLog("ESP8266 ONLINE");
-  }catch{
-    addLog("Connection failed");
+  // Find selected page
+  const target = document.getElementById(id);
+
+  // Show selected page
+  if(target){
+    target.classList.add('active');
   }
+
+  // Update navigation buttons
+  document.querySelectorAll('nav button').forEach(button=>{
+
+    button.classList.toggle(
+      'active',
+      button.dataset.page === id
+    );
+
+  });
+
+  // Scroll to page top
+  window.scrollTo({
+    top:0,
+    behavior:'smooth'
+  });
+
 }
 
-async function car(command){
-  try{
-    await fetch(ROBOT_URL + "/?State=" + command,{cache:"no-store"});
-    addLog("CAR: " + command);
-  }catch{
-    addLog("Car command failed");
-  }
-}
 
-function loadCamera(inputId,imageId){
-  const url = document.getElementById(inputId).value.trim();
-  if(!url){
-    addLog("Camera URL required");
-    return;
-  }
-  document.getElementById(imageId).src = url;
-  const n = imageId.replace("view","");
-  document.getElementById("ct"+n).style.display = "none";
-  addLog("Camera stream loaded");
-}
+// =====================================
+// ACTIVATE ALL NAVIGATION AND LINKS
+// =====================================
 
-async function startMic(){
-  try{
-    micStream = await navigator.mediaDevices.getUserMedia({audio:true});
-    addLog("Microphone active");
-  }catch{
-    addLog("Microphone permission denied");
-  }
-}
+document.querySelectorAll('[data-page]').forEach(button=>{
 
-function stopMic(){
-  if(micStream){
-    micStream.getTracks().forEach(track => track.stop());
-  }
-  micStream = null;
-  addLog("Microphone stopped");
-}
+  button.addEventListener('click',function(event){
 
-const keys = {
-  ArrowUp:"F",ArrowDown:"B",ArrowLeft:"L",ArrowRight:"R",
-  w:"F",W:"F",s:"B",S:"B",a:"L",A:"L",d:"R",D:"R"
-};
+    event.preventDefault();
 
-document.addEventListener("keydown",function(e){
-  if(e.repeat) return;
-  if(keys[e.key]){
-    e.preventDefault();
-    car(keys[e.key]);
-  }
+    const pageId = this.dataset.page;
+
+    if(pageId){
+      openPage(pageId);
+    }
+
+  });
+
 });
 
-document.addEventListener("keyup",function(e){
-  if(keys[e.key]) car("S");
+
+// =====================================
+// SPARKYAN WEBSITE INITIALIZATION
+// =====================================
+
+document.addEventListener('DOMContentLoaded',()=>{
+
+  console.log("SPARKYAN Website Loaded Successfully");
+
 });
 
-window.addEventListener("blur",function(){
-  car("S");
-});
-
-function updateClock(){
-  document.getElementById("clock").textContent = new Date().toLocaleTimeString();
-}
-
-setInterval(updateClock,1000);
-
-addLog("SPARK P.WEB ONLINE");
-addLog("Waiting for user input...");
-addLog("System Ready.");
 </script>
-<div style="text-align:center; padding:12px 10px 16px; color:#8aa5b5; font-size:12px; letter-spacing:0.5px;">
-  Made by Aarav Khari
-</div>
+
 </body>
 </html>
